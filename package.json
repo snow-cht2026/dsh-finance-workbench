@@ -1,7 +1,7 @@
 {
   "name": "dsh-finance-workbench",
   "version": "1.0.6",
-  "description": "金途工作台 DSH 插件：岗位看板 / 检索快照 / AI 简历诊断 / 联网搜索 / 自动刷新岗位快照",
+  "description": "金途工作台 DSH 插件：通用求职工作台（岗位看板 / 简历自检 / 面试题库 / 联网搜岗 / JD AI 诊断），适用于各类行业",
   "type": "module",
   "main": "./lib/index.js",
   "exports": {
